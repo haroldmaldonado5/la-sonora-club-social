@@ -145,3 +145,94 @@ section { position: relative; width: 100vw; overflow: hidden; }
   pointer-events:none;
   z-index:1;
 }
+
+
+/* ============================================
+   MOBILE RESPONSIVE — max-width: 768px
+   ============================================ */
+
+@media (max-width: 768px) {
+
+  /* Ocultar cursor custom en touch */
+  .cursor { display: none; }
+
+  /* Nav dots — ocultar en mobile */
+  .nav-dots { display: none; }
+
+  /* HERO */
+  .hero-logo { width: 85%; max-width: 300px; }
+  .floating-text { padding: 0 24px; }
+  .sec-hero, .sec-foto-hero, .sec-cierre { height: 100svh; }
+
+  /* CONCEPTO Y HEADERS */
+  .sec-concepto, .sec-header { padding: 80px 24px; }
+  .sec-concepto h2, .sec-header h2 { font-size: clamp(28px, 8vw, 48px); }
+
+  /* SHEETS (logos, patron) */
+  .sec-sheet { padding: 48px 16px; }
+
+  /* AISLADO */
+  .sec-aislado { padding: 80px 24px; }
+  .centered-logo { max-width: 220px; }
+
+  /* PALETA — stack vertical en mobile */
+  .sec-paleta { flex-direction: column; height: auto; }
+  .swatch { padding: 32px 24px; min-height: 80px; }
+  .swatch:hover { flex: 1; }
+
+  /* ICONOS */
+  .sec-iconos { padding: 80px 24px; }
+  .icon-grid { width: 100%; }
+
+  /* GRIDS 2 y 3 — stack vertical */
+  .sec-grid-2 { flex-direction: column; }
+  .sec-grid-3 { flex-direction: column; }
+  .grid-img { width: 100%; height: 260px; }
+
+  /* MASONRY — 1 columna en mobile */
+  .sec-masonry { padding: 0 16px 48px; }
+  .masonry-grid { columns: 1; column-gap: 0; }
+  .poster { margin-bottom: 6px; }
+
+  /* CIERRE */
+  .cierre-logo { max-width: 130px; margin-bottom: 28px; }
+
+  /* LAYOUT helpers */
+  .w-40, .w-60 { width: 100%; padding: 24px; }
+
+  /* Parallax desactivado en mobile (performance) */
+  .parallax-bg { background-attachment: scroll; }
+
+  /* Mono labels */
+  .mono-label { font-size: 10px; letter-spacing: 0.15em; }
+
+  /* Merch grid */
+  .sec-merch-grid { flex-direction: column; }
+  .sec-merch-grid img { width: 100%; }
+}
+
+/* ============================================
+   TABLET — 769px a 1024px
+   ============================================ */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .sec-concepto, .sec-header { padding: 100px 48px; }
+  .sec-aislado { padding: 100px 48px; }
+  .sec-iconos { padding: 100px 48px; }
+
+  /* Masonry 2 columnas en tablet */
+  .masonry-grid { columns: 2; }
+
+  /* Paleta ok en tablet */
+  .sec-paleta { height: 260px; }
+
+  /* Grids */
+  .grid-img { height: 320px; }
+
+  /* Hero logo */
+  .hero-logo { width: 60%; max-width: 380px; }
+
+  /* Parallax desactivado en tablet también */
+  .parallax-bg { background-attachment: scroll; }
+}
