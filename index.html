@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Sonora Club Social</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+</head>
+<body>
+    <div class="nav-dots"></div>
+
+    <main class="smooth-scroll-wrapper">
+
+        <!-- S01 HERO -->
+        <section class="sec-hero" data-nav="01" style="
+          position: relative;
+          overflow: hidden;
+          width: 100%;
+          height: 100vh;
+          background-image: url('assets/editorial/hallwaylleno.png');
+          background-size: cover;
+          background-position: center center;
+        ">
+            <div class="color-overlay" style="z-index: 1;"></div>
+            <div style="
+              position: absolute;
+              top: 0; left: 0;
+              width: 100%; height: 100%;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              text-align: center;
+              z-index: 2;
+              padding: 0 20px;
+              box-sizing: border-box;
+            " class="reveal">
+              <img src="assets/logo/logo_primario.png" 
+                alt="La Sonora" 
+                style="
+                  max-width: 480px;
+                  width: 70%;
+                  display: block;
+                  margin: 0 auto;
+                  position: static;
+                "
+                class="flicker"
+              >
+              <div style="
+                width: 60px; height: 1px;
+                background: rgba(240,163,42,0.5);
+                margin: 28px auto;
+              "></div>
+              <p style="
+                font-family: 'IBM Plex Mono', monospace;
+                font-size: 11px;
+                color: rgba(243,231,210,0.5);
+                letter-spacing: .2em;
+                text-transform: uppercase;
+                margin: 0;
+              ">HiFi Bar &middot; Cocteler&iacute;a de Autor &middot; Club Social</p>
+              <p style="
+                font-family: 'IBM Plex Mono', monospace;
+                font-size: 10px;
+                color: rgba(243,231,210,0.3);
+                letter-spacing: .25em;
+                text-transform: uppercase;
+                margin: 12px 0 0;
+              ">Calle Cerra &middot; San Juan &middot; Puerto Rico</p>
+            </div>
+        </section>
+
+        <!-- S03 LOGO PRIMARIO -->
+        <section class="sec-sheet bg-crema" data-nav="03">
+            <img src="assets/logo/logo_primario_sheet.png" class="full-width reveal" alt="Logo Primario Sheet">
+        </section>
+
+        <!-- S04 LOGO SECUNDARIO -->
+        <section class="sec-sheet bg-negro" data-nav="04">
+            <img src="assets/logo/logo_secundario_sheet.png" class="full-width reveal" alt="Logo Secundario Sheet">
+        </section>
+
+        <!-- S05 PATRON -->
+        <section class="sec-sheet bg-crema" data-nav="05">
+            <img src="assets/logo/patron_sheet.png" class="full-width reveal" alt="Patron Sheet">
+        </section>
+
+        <!-- S08 ICONOS -->
+        <section class="sec-iconos bg-negro flex-col section-dark" data-nav="08">
+            <div style="text-align:center;margin-bottom:60px;padding:0 40px;">
+                <p class="mono-label color-rojo reveal">005 — SISTEMA DE ÍCONOS</p>
+                <h2 class="color-crema reveal typewriter" style="font-style:italic;font-size:clamp(28px, 3.5vw, 52px);margin:16px 0;">Lenguaje visual analógico.</h2>
+                <p class="mono-label reveal" style="max-width:660px;margin:0 auto;line-height:1.9;opacity:0.6;">16 íconos construidos desde el universo del audio, la coctelería y la cultura nocturna. Sirven como lenguaje visual para menú, señalética, posters y piezas digitales.</p>
+            </div>
+            <img src="assets/logo/iconos.png" class="icon-grid hover-glow reveal" alt="Iconos">
+        </section>
+
+        <!-- S07 PALETA -->
+        <section class="sec-paleta bg-negro section-dark" data-nav="07">
+            <div class="swatch bg-negro" style="border-right: 1px solid rgba(255,255,255,0.05);">
+                <span class="mono-label color-crema opacity-70">#0B0B08</span>
+            </div>
+            <div class="swatch bg-rojo">
+                <span class="mono-label color-crema">#B01318</span>
+            </div>
+            <div class="swatch bg-ambar">
+                <span class="mono-label color-crema">#F0A32A</span>
+            </div>
+            <div class="swatch bg-crema">
+                <span class="mono-label color-crema" style="mix-blend-mode:difference;">#F3E7D2</span>
+            </div>
+        </section>
+
+        <!-- S09 ESPACIO -->
+        <section class="sec-concepto bg-crema" data-nav="09" style="padding-bottom: 40px;">
+            <p class="mono-label color-rojo reveal">007 — EL ESPACIO</p>
+            <h2 class="color-negro reveal typewriter">El espacio.</h2>
+        </section>
+
+        <!-- S10 FOTO HERO -->
+        <section class="sec-foto-hero" data-nav="10">
+            <div class="parallax-bg" style="background-image: url('assets/editorial/hallwaylleno.png');"></div>
+            <div class="color-overlay" style="background: rgba(11,11,8,0.2);"></div>
+        </section>
+
+        <!-- GRID EDITORIAL FUSIONADO -->
+        <section class="sec-grid-2 bg-crema" data-nav="11">
+            <img src="assets/editorial/interior2.png" class="grid-img reveal" style="height: 600px;" alt="Interior 2">
+            <img src="assets/editorial/interior3.png" class="grid-img reveal" style="height: 600px;" alt="Interior 3">
+        </section>
+
+        <section class="sec-grid-3 bg-negro section-dark" data-nav="13">
+            <img src="assets/editorial/personas1.png" class="grid-img reveal" style="height: 500px;" alt="P1">
+            <img src="assets/editorial/personas2.png" class="grid-img reveal" style="height: 500px;" alt="P2">
+            <img src="assets/editorial/personas3.png" class="grid-img reveal" style="height: 500px;" alt="P3">
+        </section>
+
+        <section class="sec-grid-2 bg-negro section-dark">
+            <img src="assets/editorial/interior1.png" class="grid-img reveal" style="height: 500px;" alt="Bar Mockup">
+            <img src="assets/editorial/interior4.png" class="grid-img reveal" style="height: 500px;" alt="Bar Mockup 2">
+        </section>
+
+        <!-- S16 MERCH HEADER -->
+        <section class="sec-header bg-crema" data-nav="16">
+            <p class="mono-label color-rojo reveal">009 — MERCH</p>
+            <h2 class="color-negro reveal typewriter">Merch.</h2>
+        </section>
+
+        <!-- S17 TSHIRT 1 -->
+        <section class="sec-grid-2 bg-crema" data-nav="17">
+            <img src="assets/merch/Tshirt1.png" class="grid-img reveal" style="height: 620px;" alt="Tshirt 1" onerror="this.src='assets/merch/tshirt1.png'">
+            <img src="assets/merch/tshirt2.png" class="grid-img reveal" style="height: 620px;" alt="Tshirt 2">
+        </section>
+
+        <!-- S18 TSHIRT 2 -->
+        <section class="sec-grid-2 bg-crema" data-nav="18">
+            <img src="assets/merch/tshirt3.png" class="grid-img reveal" style="height: 620px;" alt="Tshirt 3">
+            <img src="assets/merch/tshirt4.png" class="grid-img reveal" style="height: 620px;" alt="Tshirt 4">
+        </section>
+
+        <!-- S19 TOTE Y VASOS -->
+        <section class="sec-grid-2 bg-crema" data-nav="19">
+            <img src="assets/merch/totebag.png" class="grid-img reveal" style="height: 620px;" alt="Tote">
+            <img src="assets/merch/vasos.jpg" class="grid-img reveal" style="height: 620px;" alt="Vasos">
+        </section>
+
+        <!-- S14 POSTERS HEADER -->
+        <section class="sec-header bg-negro section-dark" data-nav="14">
+            <p class="mono-label color-rojo reveal">ARCHIVO SONORO</p>
+            <h2 class="color-crema misreg reveal typewriter">Posters y Eventos.</h2>
+        </section>
+
+        <!-- S15 POSTERS MASONRY -->
+        <section class="sec-masonry bg-negro section-dark" data-nav="15">
+            <div class="masonry-grid">
+                <img src="assets/posters/pos1.png" class="poster reveal" alt="P1">
+                <img src="assets/posters/pos2.png" class="poster reveal" alt="P2">
+                <img src="assets/posters/pos3.png" class="poster reveal" alt="P3">
+                <img src="assets/posters/pos4.png" class="poster reveal" alt="P4">
+                <img src="assets/posters/pos5.png" class="poster reveal" alt="P5">
+                <img src="assets/posters/pos6.png" class="poster reveal" alt="P6">
+                <img src="assets/posters/pos7.png" class="poster reveal" alt="P7">
+                <img src="assets/posters/pos8.png" class="poster reveal" alt="P8">
+                <img src="assets/posters/pos9.png" class="poster reveal" alt="P9">
+                <img src="assets/posters/pos10.png" class="poster reveal" alt="P10">
+                <img src="assets/posters/pos11.png" class="poster reveal" alt="P11">
+                <img src="assets/posters/pos12.png" class="poster reveal" alt="P12">
+                <img src="assets/posters/pos13.png" class="poster reveal" alt="P13">
+                <img src="assets/posters/pos14.png" class="poster reveal" alt="P14">
+                <img src="assets/posters/pos15.png" class="poster reveal" alt="P15">
+                <img src="assets/posters/pos16.png" class="poster reveal" alt="P16">
+                <img src="assets/posters/pos17.png" class="poster reveal" alt="P17">
+            </div>
+        </section>
+
+        <!-- S22 CIERRE -->
+        <section class="sec-cierre bg-negro section-dark" data-nav="22">
+            <img src="assets/logo/logo_secundario.png" class="cierre-logo slowspin reveal" alt="Cierre Logo">
+            <div class="hero-line" style="width:40px;height:1px;background:rgba(240,163,42,0.5);margin:20px auto;"></div>
+            <h2 class="misreg color-rojo reveal typewriter" style="font-style:italic;font-size:32px;">Club Social</h2>
+            <p class="mono-label color-crema opacity-70 mt-3 reveal">Santurce, Puerto Rico</p>
+        </section>
+
+        <!-- FOOTER MARQUEE -->
+        <div style="overflow:hidden;background:#0B0B08;padding:18px 0;border-top:1px solid rgba(176,19,24,.4);">
+            <div style="display:inline-block;white-space:nowrap;animation:marquee 40s linear infinite;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#B01318;">
+                LA SONORA CLUB SOCIAL &nbsp;·&nbsp; CALLE CERRA &nbsp;·&nbsp; SANTURCE &nbsp;·&nbsp; HI-FI BAR &nbsp;·&nbsp; COCTELERÍA DE AUTOR &nbsp;·&nbsp; SAN JUAN &nbsp;·&nbsp; PUERTO RICO &nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;
+                LA SONORA CLUB SOCIAL &nbsp;·&nbsp; CALLE CERRA &nbsp;·&nbsp; SANTURCE &nbsp;·&nbsp; HI-FI BAR &nbsp;·&nbsp; COCTELERÍA DE AUTOR &nbsp;·&nbsp; SAN JUAN &nbsp;·&nbsp; PUERTO RICO &nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;
+                LA SONORA CLUB SOCIAL &nbsp;·&nbsp; CALLE CERRA &nbsp;·&nbsp; SANTURCE &nbsp;·&nbsp; HI-FI BAR &nbsp;·&nbsp; COCTELERÍA DE AUTOR &nbsp;·&nbsp; SAN JUAN &nbsp;·&nbsp; PUERTO RICO &nbsp;·&nbsp;
+            </div>
+        </div>
+
+        <!-- FIRMA FINAL -->
+        <p style="text-align:center;font-family:'IBM Plex Mono',monospace;font-size:10px;color:rgba(243,231,210,0.18);letter-spacing:.22em;text-transform:uppercase;padding:20px 0 44px;background:#0B0B08;margin:0;">
+            Created by C5M Studio
+        </p>
+
+    </main>
+
+    <div class="scanline"></div>
+    <canvas id="vhs-canvas" style="position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:9990;opacity:0;transition:opacity 0.2s;"></canvas>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
